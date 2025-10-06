@@ -1,0 +1,30 @@
+.leftbtn {
+    background-color: lightgray;
+    opacity: 50%;
+}
+.rightbtn {
+    background-color: rgb(188, 186, 186);
+    opacity: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: auto 1fr auto; /* left button | image | right button FR IS A FRACTON OF AVAILABE SPACE so  */
+  align-items: center; /* vertically center buttons with images */
+  justify-items: center; /* horizontally center each cell */
+  max-width: 500px; /* optional: limit width */
+  margin: auto;     /* center grid on the page */
+}
+
+.grid img {
+  width: 150px;   /* adjust size as needed */
+  height: auto;
+}
+
+.leftbtn, .rightbtn {
+  font-size: 2rem;   /* make arrows bigger  REM IS PROPORTIONAL TO THE BASE FONT OF THE PAGE*/
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+
